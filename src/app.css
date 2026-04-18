@@ -1,0 +1,53 @@
+/* src/app.css */
+:root {
+    /* Professional Olive Palette */
+    --brand-green: #424632;
+    --brand-green-hover: #565b41;
+    --brand-light: #f4f5f0; 
+    --transition-smooth: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+    background-color: #fafaf9;
+    color: #333;
+}
+
+.swap-circle {
+    width: 40px;
+    height: 40px;
+    background: var(--brand-light);
+    color: var(--brand-green);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    box-shadow: 0 2px 8px rgba(66, 70, 50, 0.15);
+}
+
+.info-box {
+    background: var(--brand-light);
+    padding: 12px 20px;
+    border-radius: 12px;
+    color: var(--brand-green);
+    font-weight: 500;
+    border: 1px solid rgba(66, 70, 50, 0.1);
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+h1.display-4 {
+    font-size: 2.8rem;
+    font-weight: 800;
+}
+
+@media (max-width: 576px) {
+    h1.display-4 {
+        font-size: 2.2rem;
+    }
+}
